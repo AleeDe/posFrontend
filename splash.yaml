@@ -1,0 +1,13 @@
+flutter_native_splash:
+  color: "#ffffff"
+  color_dark: "#272727"
+  image: assets/logo/t-store-splash-logo-black.png
+  image_dark: assets/logo/t-store-splash-logo-white.png
+
+  android_12:
+    image: assets/logo/t-store-splash-logo-black.png
+    image_dark: assets/logo/t-store-splash-logo-white.png
+    color: "#ffffff"
+    color_dark: "#272727"
+
+  web: false
